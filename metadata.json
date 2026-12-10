@@ -1,0 +1,6 @@
+{
+  "name": "TradeLedger",
+  "description": "Buy & sell order management app with team referral commissions, wallet ledger, bank verification, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

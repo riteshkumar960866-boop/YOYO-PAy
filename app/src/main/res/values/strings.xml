@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TradeLedger</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_buy">Buy</string>
+    <string name="nav_sell">Sell / UPI</string>
+    <string name="nav_team">Team</string>
+    <string name="nav_mine">Mine</string>
+    <string name="transparency_notice">All commission rates are transparent. Payments are processed through authorized payment providers. No guaranteed profit claims.</string>
+</resources>
